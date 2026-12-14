@@ -1,0 +1,11 @@
+{
+  "name": "alchemy-4411-repro-main",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@alchemy.run/aws": "https://pkg.alchemy.run/@alchemy.run/aws/65c745a",
+    "@effect/platform-node": "4.2.1",
+    "alchemy": "https://pkg.alchemy.run/alchemy/65c745a",
+    "effect": "4.2.1"
+  }
+}
